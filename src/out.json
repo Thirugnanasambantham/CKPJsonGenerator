@@ -1,0 +1,69 @@
+{
+  "process_name": "Sample",
+  "environment_type": "desktop",
+  "steps": [
+    {
+      "step_id": "1",
+      "platform": "desktop",
+      "action": "click",
+      "target": {
+        "identifier": "",
+        "type": null
+      },
+      "value": null,
+      "wait_ms": null,
+      "wait_after_ms": null,
+      "duration_ms": null,
+      "timeout_ms": null,
+      "title": null,
+      "text": null,
+      "keys": null,
+      "file_path": null,
+      "sheet_name": null,
+      "output_variable": null,
+      "url": null,
+      "method": null,
+      "body": null,
+      "headers": {},
+      "parameters": {},
+      "connection_string": null,
+      "query": null,
+      "retry_on_failure": null,
+      "screenshot_on_complete": null
+    },
+    {
+      "step_id": "2",
+      "platform": "desktop",
+      "action": "type",
+      "target": {
+        "identifier": "",
+        "type": null
+      },
+      "value": null,
+      "wait_ms": null,
+      "wait_after_ms": null,
+      "duration_ms": null,
+      "timeout_ms": null,
+      "title": null,
+      "text": null,
+      "keys": null,
+      "file_path": null,
+      "sheet_name": null,
+      "output_variable": null,
+      "url": null,
+      "method": null,
+      "body": null,
+      "headers": {},
+      "parameters": {},
+      "connection_string": null,
+      "query": null,
+      "retry_on_failure": null,
+      "screenshot_on_complete": null
+    }
+  ],
+  "metadata": {
+    "source": "epiplex_recorder",
+    "total_steps": 2,
+    "version": "1.0"
+  }
+}
